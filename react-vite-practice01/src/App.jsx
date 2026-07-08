@@ -1,13 +1,20 @@
 import reactLogo from "./assets/react-core-concepts.png";
-import componentImage from "./assets/components.png";
-
-import propsImg from "./assets/config.png";
-import jsxImg from "./assets/jsx-ui.png";
-import stateImg from "./assets/state-mgmt.png";
-
+import {CoreConcepts} from "./components/CoreConcepts.jsx";
 import Footer from "./components/Footer.jsx";
+import TabButton from "./components/TabButtons.jsx"
+
+import {useState} from 'react';
+
 
 function App() {
+  const [selectedtopic , setSelectedTopic ]= useState('please click a button');
+ 
+  function handleSelect(selectedButton){
+    console.log(selectedButton);
+    setSelectedTopic(selectedButton);
+    // select button componnet jsx or state or props 
+
+  }
   return (
     <div>
       <header>
@@ -20,32 +27,33 @@ function App() {
         <h2>Core Concepts </h2>
 
         <ul>
-          <CoreConcepts
-            title="Components"
-            description="The core UI building blocks."
-            image={componentImage}
+          <CoreConcept
+             {...CoreConcepts[0]}
           />
-
-          <CoreConcepts
-            title="JSX"
-            description="HTML-like syntax in JavaScript."
-            image={jsxImg}
+ <CoreConcept
+             {...CoreConcepts[1]}
           />
-
-          <CoreConcepts
-            title="Props"
-            description="Pass data between components."
-            image={propsImg}
+          <CoreConcept
+             {...CoreConcepts[2]}
           />
-
-          <CoreConcepts
-            title="State"
-            description="Manage dynamic data."
-            image={stateImg}
+ <CoreConcept
+             {...CoreConcepts[3]}
           />
+          
         </ul>
         
         </section>
+
+        <section id="examples">
+        <h2> Examples </h2>
+        <menu>
+        <TabButton onSelect={() => handleSelect('componetns') }>Components  </TabButton>
+        <TabButton onSelect={() => handleSelect('jsx') }>JSX </TabButton>
+        <TabButton onSelect={() => handleSelect('props') }>Props </TabButton>
+        <TabButton onSelect={() => handleSelect('stage') }>State </TabButton> </menu>
+        </section>
+        
+        {selectedtopic}
         <Footer />
       </main>
 
@@ -78,14 +86,14 @@ function Header() {
   );
 }
 
-function CoreConcepts(props) {
+function CoreConcept({image , title , description}) {
   return (
     <li>
-      <img src={props.image} alt={props.title} />
+      <img src={image} alt={title} />
 
-      <h3>{props.title}</h3>
+      <h3>{title}</h3>
 
-      <p>{props.description}</p>
+      <p>{description}</p>
     </li>
   );
 }
