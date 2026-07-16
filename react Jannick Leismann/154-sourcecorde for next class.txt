@@ -1,0 +1,71 @@
+Hi, in the next lesson we will create a react component.
+
+
+
+Feel free to copy the code here:
+
+
+
+
+
+export function InvoiceDetails({invoiceNumber, customerName, amount, dueDate, taxRate, status}){
+ 
+    const totalWithTax =  (amount * (1 + taxRate)).toFixed(2);
+ 
+ 
+    return (
+ 
+        <div>
+ 
+            <h2>#Invoice: {invoiceNumber}</h2>
+            <p>Customer: {customerName}</p>
+            <p>Amount: ${amount.toFixed(2)}</p>
+            <p>Tax Rate: {taxRate * 100}%</p>
+            <p>Total: ${totalWithTax}</p>
+            <p>
+                Status: <span className={`status ${status}`}>{status}</span>
+            </p>
+            <p>Due Date: {dueDate}</p>
+        </div>
+ 
+    )
+ 
+}
+
+
+
+===
+Finishing the course
+Hey!
+
+
+
+Congratulations! You have successfully completed the course 🎉
+
+
+
+Please make sure to leave a rating here at Udemy.
+
+
+
+If you would like to share any additional feedback with me, please send an email to jannick@tutorials.eu
+
+
+
+Hope to see you back in another course of mine!
+
+
+
+Kind regards,
+
+Jannick
+
+===============
+Sourcecode: Moviedux
+In case you need the source code to look up something during development, you can find the project right here in this GitHub repository: https://github.com/JannickLeismann/react-moviedux
+
+Simply bookmark the repository page or come back here whenever you need the source code.
+
+
+
+Let's get started!
