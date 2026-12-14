@@ -1,0 +1,383 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.pageWrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.topNavbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background-color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.navInner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brandGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background-color: #ecfdf5;
+  padding: 4px;
+  object-fit: contain;
+}
+
+.brandName {
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: #0f172a;
+}
+
+.navLinks {
+  display: flex;
+  gap: 20px;
+}
+
+.navLink {
+  text-decoration: none;
+  color: #475569;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.navLink:hover {
+  color: #16a34a;
+}
+
+/* Hero Section */
+.heroSection {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 56px 24px 32px;
+  text-align: center;
+}
+
+.heroPill {
+  display: inline-block;
+  background-color: #dcfce7;
+  color: #166534;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.h1 {
+  margin: 0 0 14px;
+  font-size: 2.5rem;
+  line-height: 1.15;
+  color: #0f172a;
+}
+
+.heroSubtext {
+  margin: 0 auto 24px;
+  max-width: 620px;
+  font-size: 1.05rem;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.heroActions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.heroPrimaryBtn {
+  background-color: #16a34a;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.heroSecondaryBtn {
+  background-color: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* Store Sections */
+.storeSection {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 36px 24px;
+  width: 100%;
+  text-align: center;
+}
+
+.sectionHeading {
+  margin: 0 0 8px;
+  font-size: 1.75rem;
+  color: #0f172a;
+}
+
+.sectionSubheading {
+  margin: 0 0 28px;
+  color: #64748b;
+  font-size: 0.98rem;
+}
+
+.plantComponent {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+/* Gallery Card (BosaiPlantComponent.jsx) */
+.plantCard {
+  width: 290px;
+  border-radius: 14px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.plantImage {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.plantCardBody {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.plantCardTitle {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #0f172a;
+}
+
+.plantDesc {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #475569;
+  line-height: 1.45;
+}
+
+.plantPrice {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #16a34a;
+  margin: 4px 0 0;
+}
+
+.cardBtn {
+  width: 100%;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 10px;
+  background-color: #16a34a;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.cardBtn:hover {
+  background-color: #15803d;
+}
+
+/* Checkout Page */
+.checkoutWrapper {
+  min-height: 100vh;
+  padding: 32px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkoutCard {
+  width: 100%;
+  max-width: 440px;
+  padding: 24px;
+  border-radius: 16px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  text-align: left;
+}
+
+.backBtn {
+  background-color: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.checkoutImage {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.checkoutTitle {
+  margin: 16px 0 4px;
+  font-size: 1.4rem;
+}
+
+.checkoutUnitPrice {
+  margin: 0 0 12px;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.checkoutFeatures {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+  color: #334155;
+  font-size: 0.92rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.qtyRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-top: 1px solid #e2e8f0;
+}
+
+.qtyControls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.qtyBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.qtyVal {
+  font-weight: 700;
+  min-width: 20px;
+  text-align: center;
+}
+
+.addonRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.checkoutTotalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 1.15rem;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.checkoutBtn {
+  width: 100%;
+  margin-top: 16px;
+  padding: 13px 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #16a34a;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.orderSuccessBox {
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: 10px;
+  background-color: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+  font-size: 0.95rem;
+}
+
+/* Footer */
+.storeFooter {
+  margin-top: auto;
+  background-color: #0f172a;
+  color: #cbd5e1;
+  padding: 28px 24px;
+  text-align: center;
+}
+
+.footerHighlights {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+.footerCopy {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #94a3b8;
+}
